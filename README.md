@@ -1,4 +1,4 @@
-# advent-of-code
+# aoc
 
 <table align="center" width="100%">
   <tr>
@@ -7,13 +7,16 @@
            style="width: auto; height: auto;" />
   </tr>
 </table>
-List of programming languages I want to complete AOC challenges on.
+A repository of my collection of programming and coding solutions for the annual Advent of Code event.
+
+List of programming languages I want to complete AOC challenges on
 
 ---
 
-- 2025 - Fortran
-- 2024 - Mojo 
-- 2023 - Rust
+- 2026 - Assembly Language 
+- 2025 - Fortran (Completed)
+- 2024 - Mojo (Completed)
+- 2023 - Rust (Completed)
 - 2022 - Ada
 - 2021 - Zig
 - 2020 - Java
@@ -21,7 +24,11 @@ List of programming languages I want to complete AOC challenges on.
 - 2018 - Go
 - 2017 - C#
 - 2016 - C++
-- 2015 - C
+- 2015 - C (Completed)
 
 ---
-A repository of my collection of programming and coding solutions for the annual Advent of Code event.
+License
+
+MIT
+
+---
