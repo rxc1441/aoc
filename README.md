@@ -11,7 +11,7 @@ A repository of my collection of programming and coding solutions for the annual
 
 ---
 
-List of programming languages I want to complete annual AOC events in
+List of programming languages I want to complete the annual AOC event in
 
 - 2026 - Assembly Language 
 - 2025 - Fortran (Completed)
