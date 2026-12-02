@@ -1,20 +1,18 @@
-# pixi environments
-.pixi
-*.egg-info
-
-# magic environments
-.magic
-
 # subrepo directories
 2015/lib/*
 2025/lib/libuv/*
 
 # pixi environments
+.pixi
 .pixi/*
+*.egg-info
 !.pixi/config.toml
 
 # local builds
+*.csv
+*.o
 *.txt~
 *.f90~
 *.cpp~
 *.R~
+

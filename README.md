@@ -7,6 +7,7 @@
            style="width: auto; height: auto;" />
   </tr>
 </table>
+
 A repository of my collection of programming and coding solutions for the annual Advent of Code event.
 
 ---
@@ -27,6 +28,7 @@ List of programming languages I want to complete the annual AOC event in
 - 2015 - C (Completed)
 
 ---
+
 License
 
 MIT
