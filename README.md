@@ -9,9 +9,9 @@
 </table>
 A repository of my collection of programming and coding solutions for the annual Advent of Code event.
 
-List of programming languages I want to complete AOC challenges on
-
 ---
+
+List of programming languages I want to complete annual AOC events in
 
 - 2026 - Assembly Language 
 - 2025 - Fortran (Completed)
