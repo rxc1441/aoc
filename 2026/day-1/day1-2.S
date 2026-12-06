@@ -4,7 +4,7 @@
  *   ld day1-2.o -o day1-2
  *
  * Run program:
- *   ./day1 input.csv
+ *   ./day1-2 input.csv
  */
 
 .section .bss
